@@ -1,0 +1,6 @@
+{
+  "name": "RoyalMarket",
+  "description": "An intelligent web-based e-commerce platform featuring an algorithm-driven dynamic pricing engine, real-time demand and inventory monitoring, competitor pricing tracking, role-based controls, interactive shopping and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
